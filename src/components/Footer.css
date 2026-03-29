@@ -1,0 +1,136 @@
+.footer-wrapper {
+  background-color: var(--secondary-color);
+  color: var(--white);
+  padding-top: 50px;
+}
+
+.final-cta-section {
+  background-color: var(--primary-color);
+  margin: -50px 20px 50px 20px;
+  border-radius: 20px;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  z-index: 10;
+}
+
+.final-cta-container {
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.cta-headline {
+  font-size: 2.5rem;
+  color: var(--white);
+  margin-bottom: 30px;
+  font-family: var(--font-heading);
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.main-footer {
+  padding: 60px 0 40px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+}
+
+.footer-brand .logo {
+  color: var(--white);
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.footer-tagline {
+  color: #ccc;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  max-width: 300px;
+}
+
+.social-links a {
+  display: inline-block;
+  color: var(--white);
+  font-size: 0.95rem;
+  transition: color 0.3s;
+  padding: 5px 0;
+}
+
+.social-links a:hover {
+  color: var(--primary-color);
+}
+
+.footer-links h3, .footer-contact h3 {
+  font-family: var(--font-heading);
+  color: var(--white);
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.footer-links ul, .footer-contact ul {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-links a {
+  color: #ccc;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--primary-color);
+  padding-left: 5px;
+}
+
+.footer-contact li {
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+.footer-bottom {
+  padding: 20px 0;
+  text-align: center;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 992px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .footer-brand {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .cta-headline {
+    font-size: 2rem;
+  }
+  
+  .final-cta-section {
+    margin: -50px 10px 40px 10px;
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer-brand {
+    grid-column: span 1;
+  }
+}

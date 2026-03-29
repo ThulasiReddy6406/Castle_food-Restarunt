@@ -1,0 +1,260 @@
+[
+  {
+    "id": 1,
+    "customerName": "PONNA",
+    "customerPhone": "999",
+    "customerAddress": "PUNE",
+    "items": [
+      {
+        "id": 1,
+        "name": "Classic Cheese Burger",
+        "category": "Fast Food",
+        "description": "Juicy patty with fresh lettuce, tomato, and our secret sauce.",
+        "price": "₹80",
+        "image": "/src/assets/menu_burger_1774541940487.png",
+        "highlight": false,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 80,
+    "transactionId": "786985976",
+    "paymentMethod": "UPI",
+    "createdAt": "2026-03-26T16:46:11.613Z"
+  },
+  {
+    "id": 2,
+    "customerName": "Thulasi nadha reddy Ganthi",
+    "customerPhone": "08688145058",
+    "customerAddress": "Velpanuru",
+    "items": [
+      {
+        "id": 4,
+        "name": "Spicy Paneer Wrap",
+        "category": "Snacks",
+        "description": "Spicy and tangy paneer wrapped in a fresh flatbread.",
+        "price": "₹90",
+        "image": "/src/assets/hero_background_1774541800542.png",
+        "highlight": false,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 90,
+    "transactionId": "89686868",
+    "paymentMethod": "UPI",
+    "createdAt": "2026-03-26T16:49:31.683Z"
+  },
+  {
+    "id": 3,
+    "customerName": "Thulasi nadha reddy Ganthi",
+    "customerPhone": "08688145058",
+    "customerAddress": "Velpanuru",
+    "items": [
+      {
+        "id": 1,
+        "name": "Classic Cheese Burger",
+        "category": "Fast Food",
+        "description": "Juicy patty with fresh lettuce, tomato, and our secret sauce.",
+        "price": "₹80",
+        "image": "/src/assets/menu_burger_1774541940487.png",
+        "highlight": false,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 80,
+    "transactionId": "9087868979",
+    "paymentMethod": "UPI",
+    "createdAt": "2026-03-26T16:52:12.862Z"
+  },
+  {
+    "id": 4,
+    "customerName": "Thulasi nadha reddy Ganthi",
+    "customerPhone": "08688145058",
+    "customerAddress": "Velpanuru",
+    "items": [
+      {
+        "id": 1,
+        "name": "Classic Cheese Burger",
+        "category": "Fast Food",
+        "description": "Juicy patty with fresh lettuce, tomato, and our secret sauce.",
+        "price": "₹80",
+        "image": "/src/assets/menu_burger_1774541940487.png",
+        "highlight": false,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 80,
+    "transactionId": null,
+    "paymentMethod": "Cash",
+    "createdAt": "2026-03-26T16:53:42.773Z"
+  },
+  {
+    "id": 5,
+    "customerName": "Thulasi nadha reddy Ganthi",
+    "customerPhone": "08688145058",
+    "customerAddress": "Velpanuru",
+    "items": [
+      {
+        "id": 4,
+        "name": "Spicy Paneer Wrap",
+        "category": "Snacks",
+        "description": "Spicy and tangy paneer wrapped in a fresh flatbread.",
+        "price": "₹90",
+        "image": "/src/assets/hero_background_1774541800542.png",
+        "highlight": false,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 90,
+    "transactionId": null,
+    "paymentMethod": "Cash",
+    "createdAt": "2026-03-26T16:55:55.612Z"
+  },
+  {
+    "id": 6,
+    "customerName": "reddy",
+    "customerPhone": "1234",
+    "customerAddress": "foundation gate",
+    "items": [
+      {
+        "id": 1,
+        "name": "Classic Cheese Burger",
+        "category": "Fast Food",
+        "description": "Juicy patty with fresh lettuce, tomato, and our secret sauce.",
+        "price": "₹80",
+        "image": "/src/assets/menu_burger_1774541940487.png",
+        "highlight": false,
+        "quantity": 1
+      },
+      {
+        "id": 2,
+        "name": "Castle Special Cold Coffee",
+        "category": "Beverages",
+        "description": "Our signature blend, rich and creamy. A must-try!",
+        "price": "₹60",
+        "image": "/src/assets/menu_cold_coffee_1774541864503.png",
+        "highlight": true,
+        "quantity": 1
+      },
+      {
+        "id": 3,
+        "name": "Student Combo Meal",
+        "category": "Meals",
+        "description": "A fulfilling meal consisting of burger, fries, and a drink.",
+        "price": "₹150",
+        "image": "/src/assets/hero_background_1774541800542.png",
+        "highlight": false,
+        "quantity": 1
+      },
+      {
+        "id": 4,
+        "name": "Spicy Paneer Wrap",
+        "category": "Snacks",
+        "description": "Spicy and tangy paneer wrapped in a fresh flatbread.",
+        "price": "₹90",
+        "image": "/src/assets/hero_background_1774541800542.png",
+        "highlight": false,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 380,
+    "transactionId": null,
+    "paymentMethod": "Cash",
+    "createdAt": "2026-03-27T07:29:27.791Z"
+  },
+  {
+    "id": 7,
+    "customerName": "Hemanth",
+    "customerPhone": "343466314",
+    "customerAddress": "sandip university",
+    "items": [
+      {
+        "id": 1,
+        "name": "Classic Cheese Burger",
+        "category": "Fast Food",
+        "description": "Juicy patty with fresh lettuce, tomato, and our secret sauce.",
+        "price": "₹80",
+        "image": "/src/assets/menu_burger_1774541940487.png",
+        "highlight": false,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 80,
+    "transactionId": null,
+    "paymentMethod": "Cash",
+    "createdAt": "2026-03-27T15:34:19.450Z"
+  },
+  {
+    "id": 8,
+    "customerName": "ANANTHA RAJU HEMANTH",
+    "customerPhone": "9638638463",
+    "customerAddress": "Near Vittal Yashoda Mahirawani",
+    "items": [
+      {
+        "id": 2,
+        "name": "Castle Special Cold Coffee",
+        "category": "Beverages",
+        "description": "Our signature blend, rich and creamy. A must-try!",
+        "price": "₹60",
+        "image": "/src/assets/menu_cold_coffee_1774541864503.png",
+        "highlight": true,
+        "quantity": 1
+      },
+      {
+        "id": 4,
+        "name": "Spicy Paneer Wrap",
+        "category": "Snacks",
+        "description": "Spicy and tangy paneer wrapped in a fresh flatbread.",
+        "price": "₹90",
+        "image": "/src/assets/hero_background_1774541800542.png",
+        "highlight": false,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 150,
+    "transactionId": null,
+    "paymentMethod": "Cash",
+    "createdAt": "2026-03-27T15:35:26.238Z"
+  },
+  {
+    "id": 9,
+    "customerName": "PAWAN REDDY",
+    "customerPhone": "876868585",
+    "customerAddress": "sandip university",
+    "items": [
+      {
+        "id": 3,
+        "name": "Student Combo Meal",
+        "category": "Meals",
+        "description": "A fulfilling meal consisting of burger, fries, and a drink.",
+        "price": "₹150",
+        "image": "/src/assets/hero_background_1774541800542.png",
+        "highlight": false,
+        "quantity": 1
+      },
+      {
+        "id": 2,
+        "name": "Castle Special Cold Coffee",
+        "category": "Beverages",
+        "description": "Our signature blend, rich and creamy. A must-try!",
+        "price": "₹60",
+        "image": "/src/assets/menu_cold_coffee_1774541864503.png",
+        "highlight": true,
+        "quantity": 1
+      },
+      {
+        "id": 1,
+        "name": "Classic Cheese Burger",
+        "category": "Fast Food",
+        "description": "Juicy patty with fresh lettuce, tomato, and our secret sauce.",
+        "price": "₹80",
+        "image": "/src/assets/menu_burger_1774541940487.png",
+        "highlight": false,
+        "quantity": 1
+      }
+    ],
+    "totalAmount": 290,
+    "transactionId": null,
+    "paymentMethod": "Cash",
+    "createdAt": "2026-03-27T15:36:06.300Z"
+  }
+]
